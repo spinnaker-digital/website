@@ -6,7 +6,7 @@ for (const form of document.querySelectorAll('.form')) {
     const say = t => { form.querySelector('.status').textContent = t; };
     const bad = form.querySelector(':invalid');
     if (bad) {
-      say(bad.type === 'email' && bad.value ? 'Check your email address.' : 'Fill in every box so I can reply.');
+      say(bad.type === 'email' && bad.value ? 'Check your email address.' : 'Fill in every box so you can get a reply.');
       bad.focus();
       return;
     }
@@ -17,6 +17,6 @@ for (const form of document.querySelectorAll('.form')) {
       if (!r.ok) throw 0;
       form.reset();
       say('Sent. Thank you.');
-    } catch { say('That did not send. Try again, or message me on LinkedIn.'); }
+    } catch { say('That did not send. Try again, or use LinkedIn.'); }
   });
 }
