@@ -112,6 +112,7 @@ img.cover{height:auto;aspect-ratio:auto;padding:0;width:min(300px,68vw);display:
 footer p+p{margin-top:8px}
 @media(max-width:820px){.past .now,.past li,.service,.about .wrap,.author .wrap{grid-template-columns:minmax(0,1fr)}.fig b{display:inline;font-size:26px}}
 /*v3: calmer type, original colours*/
+.hero svg{overflow:visible}
 h1{font-size:clamp(32px,4vw,48px);line-height:1.16}.lead h1{font-size:clamp(34px,4.6vw,54px)}
 h2{font-size:clamp(26px,2.9vw,35px)}.service h3{font-size:22px}
 .services{padding-top:clamp(48px,7vw,88px)}.services h2{margin-bottom:28px}.service{padding-block:24px}
